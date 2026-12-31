@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html,body,#root{margin:0;min-height:100%;background:#101113}body{-webkit-font-smoothing:antialiased}button,a{outline-offset:4px}::selection{background:#d8ff79;color:#101113}
